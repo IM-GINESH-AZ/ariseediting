@@ -1,4 +1,3 @@
-\
 document.getElementById("year").textContent = new Date().getFullYear();
 
 const form = document.querySelector(".order-form");
