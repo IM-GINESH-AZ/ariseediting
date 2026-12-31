@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050b18">
+  <meta name="description" content="Official IM GINESH AZ website — explore edits and place an order.">
+  <title>IM GINESH AZ — Create Something Epic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="video-layer" aria-hidden="true">
+    <!-- Put your own video in this folder and name it background.mp4 -->
+    <video class="bg-video" autoplay muted loop playsinline poster="poster.jpg">
+      <source src="background.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="ambient" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="IM GINESH AZ home">
+      <span class="brand-mark">G</span><span>IM GINESH <b>AZ</b></span>
+    </a>
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#order">Order</a>
+      <a class="nav-cta" href="https://youtube.in/@IM_GINESH_AZ" target="_blank" rel="noopener">YouTube ↗</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span> CREATIVE EDITS · MADE WITH PASSION</div>
+      <h1>MAKE IT<br><span>UNFORGETTABLE.</span></h1>
+      <p class="hero-copy">Sharp cuts. Clean transitions. A style that hits different.<br>Welcome to the official home of IM GINESH AZ.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="#order">Place an order <span>↗</span></a>
+        <a class="button secondary" href="https://youtube.in/@IM_GINESH_AZ" target="_blank" rel="noopener">Watch on YouTube</a>
+      </div>
+      <div class="hero-note"><span class="line"></span> YOUR IDEA. MY EDIT. ONE RESULT.</div>
+    </section>
+
+    <section class="work-section" id="work">
+      <div class="section-heading">
+        <div><div class="kicker">THE CREATIVE SPACE</div><h2>Made to <span>stand out.</span></h2></div>
+        <p>Have a concept in mind? Let’s turn it into an edit worth watching.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card"><span class="feature-icon">✦</span><h3>Anime edits</h3><p>Stylish moments, rhythm, effects and transitions.</p></article>
+        <article class="feature-card"><span class="feature-icon">◈</span><h3>Custom edits</h3><p>Bring your references and ideas. We’ll shape the vibe.</p></article>
+        <article class="feature-card"><span class="feature-icon">⌁</span><h3>Short-form content</h3><p>Vertical content designed for Shorts and social feeds.</p></article>
+      </div>
+    </section>
+
+    <section class="order-section" id="order">
+      <div class="order-intro">
+        <div class="kicker">LET’S WORK TOGETHER</div>
+        <h2>Start your<br><span>order.</span></h2>
+        <p>Share the details below. Your order request will be sent to the creator by email.</p>
+        <div class="secure-note"><span>✉</span><div><b>Direct to inbox</b><small>Order requests go to zgk.business@gmail.com</small></div></div>
+      </div>
+      <form class="order-form" novalidate>
+        <input type="text" name="website" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input type="hidden" name="_subject" value="New order request — IM GINESH AZ">
+        <input type="hidden" name="_captcha" value="true">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off">
+        <div class="form-top"><span>ORDER REQUEST</span><span class="required-label">* REQUIRED</span></div>
+        <div class="field-row">
+          <label>Your name *<input name="name" type="text" placeholder="Enter your name" required maxlength="80"></label>
+          <label>Email address *<input name="email" type="email" placeholder="you@example.com" required maxlength="120"></label>
+        </div>
+        <div class="field-row">
+          <label>What do you need? *
+            <select name="orderType" required>
+              <option value="" disabled selected>Select a service</option>
+              <option>Anime edit</option><option>YouTube Shorts edit</option><option>Custom video edit</option><option>Other</option>
+            </select>
+          </label>
+          <label>Video format
+            <select name="format"><option>Vertical (9:16)</option><option>Square (1:1)</option><option>Landscape (16:9)</option><option>Not sure yet</option></select>
+          </label>
+        </div>
+        <div class="field-row">
+          <label>Budget (optional)<input name="budget" type="text" placeholder="e.g. ₹500"></label>
+          <label>Deadline (optional)<input name="deadline" type="text" placeholder="e.g. 5 days"></label>
+        </div>
+        <label>Describe your idea *<textarea name="details" rows="5" required maxlength="2500" placeholder="Tell me about the edit, reference links, music, style, and anything else I should know..."></textarea></label>
+        <label class="checkline"><input type="checkbox" required><span>I confirm these details are correct and agree to be contacted about this order. *</span></label>
+        <button class="button primary submit-button" type="submit">Send order request <span>↗</span></button>
+        <p class="form-foot">This sends an order enquiry, not an instant payment. Price and availability will be confirmed by email.</p>
+        <p class="form-status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">G</span><span>IM GINESH <b>AZ</b></span></a>
+    <span>© <span id="year"></span> IM GINESH AZ. All rights reserved.</span>
+    <a href="https://youtube.in/@IM_GINESH_AZ" target="_blank" rel="noopener">YouTube ↗</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
