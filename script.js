@@ -5,7 +5,7 @@ const status = form.querySelector(".form-status");
 const submitButton = form.querySelector(".submit-button");
 
 // Paste the deployed Google Apps Script Web App URL here after setup.
-const ORDER_ENDPOINT = "https://script.google.com/macros/s/AKfycbwfPTo54RMcwBIEeFzNxo4-iPMwCTx6v1GOntBu7Eo5ZidFxzFRm-WhRCMqlBHsuLGBjA/exec";
+const ORDER_ENDPOINT = "https://script.google.com/macros/s/AKfycbxut_7-BtdN7AqSuubJicK2Byb6BLss38NHDmu1nTXIG63EX70yiEVTs3Z7PWlOxTpvvg/exec";
 
 form.addEventListener("submit", async (event) => {
   event.preventDefault();
