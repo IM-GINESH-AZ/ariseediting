@@ -103,5 +103,14 @@
     <a href="https://youtube.in/@IM_GINESH_AZ" target="_blank" rel="noopener">YouTube ↗</a>
   </footer>
   <script src="script.js"></script>
+  <script>
+  if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+          navigator.serviceWorker.register("./sw.js")
+              .then(() => console.log("Video caching enabled!"))
+              .catch(err => console.error("SW Error:", err));
+      });
+  }
+  </script>
 </body>
 </html>
